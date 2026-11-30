@@ -11,7 +11,7 @@
 
 - 👯 I’m looking to collaborate on [happybirthday](https://github.com/zeinabbaana/happy-birthday)
 
-- 💬 Ask me about **html, css,javascrip**
+- 💬 Ask me about **html, css,javascript**
 
 - 📫 How to reach me **zeinabbaana@gmail.com**
 
